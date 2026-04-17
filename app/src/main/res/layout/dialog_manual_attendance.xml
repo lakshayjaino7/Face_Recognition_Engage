@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/et_visitor_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Visitor Name"
+        android:inputType="textPersonName" />
+
+    <EditText
+        android:id="@+id/et_visitor_vehicle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Vehicle Number (Optional)"
+        android:inputType="textCapCharacters" />
+
+    <EditText
+        android:id="@+id/et_visitor_purpose"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Purpose of Visit"
+        android:inputType="text" />
+
+    <Button
+        android:id="@+id/btn_save_visitor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Save Entry"
+        android:backgroundTint="@color/lightblue"
+        android:textColor="@color/white" />
+
+</LinearLayout>

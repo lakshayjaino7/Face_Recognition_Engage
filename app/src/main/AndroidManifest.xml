@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.geekym.face_recognition_engage">
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28"
+        tools:replace="android:maxSdkVersion" />
+
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ncpl"
+        android:label="Attendance"
+        android:roundIcon="@drawable/img_1"
+        android:theme="@style/Theme.Face_Recognition_Engage"
+        tools:replace="android:icon,android:theme"> <activity
+        android:name=".UserActivity"
+        android:exported="false" />
+        <activity
+            android:name=".Admin.AdminActivity"
+            android:exported="false"
+            android:label="@string/title_activity_admin" />
+        <activity
+            android:name=".HomeFragments.Tools.StudyMode.StudyProgress_Activity"
+            android:exported="true" />
+        <activity
+            android:name=".HomeFragments.Tools.StudyMode.StudyTimer_Activity"
+            android:exported="true"
+            tools:targetApi="26" />
+        <activity
+            android:name=".HomeFragments.Settings.AccountSettings"
+            android:exported="false" />
+        <activity
+            android:name=".HomeFragments.Settings.Profile"
+            android:exported="false" />
+        <activity
+            android:name=".HomeFragments.Tools.PDFs.Add_PDF_Activity"
+            android:exported="true" />
+        <activity
+            android:name=".HomeFragments.Tools.PDFs.PDFs_Activity"
+            android:exported="true" />
+        <activity
+            android:name=".HomeFragments.Status.Progress_Activity"
+            android:exported="true" />
+        <activity
+            android:name=".HomeFragments.Status.Attendees.Attendees"
+            android:exported="true" />
+        <activity
+            android:name=".HomeFragments.Homescreen.Attendance.Attendance_Result_Activity"
+            android:exported="true" />
+        <activity
+            android:name=".HomeFragments.Homescreen.Attendance.Attendance_Scanner_Activity"
+            android:exported="true" />
+        <activity
+            android:name=".Authentication.Forgot_Password_Activity"
+            android:exported="true" />
+        <activity
+            android:name=".Authentication.SignUp_First_Activity"
+            android:exported="true" />
+        <activity
+            android:name=".Authentication.SignUp_Second_Activity"
+            android:exported="true" />
+        <activity
+            android:name=".Authentication.SignIn_Activity"
+            android:exported="true" />
+
+        <activity
+            android:name=".Introduction.Splash_Screen_Activity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".Introduction.OnboardingActivity"
+            android:exported="true" />
+        <activity
+            android:name=".HomeScreen"
+            android:exported="true" />
+
+        <meta-data
+            android:name="com.google.mlkit.vision.DEPENDENCIES"
+            android:value="face" />
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+    </application>
+
+</manifest>
